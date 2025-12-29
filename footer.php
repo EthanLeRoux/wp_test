@@ -1,5 +1,7 @@
 <footer class="site-footer">
-  <p>© <?php echo date('Y'); ?></p>
+  <div class="container">
+    <p>© <?php echo date('Y'); ?> <?php bloginfo('name'); ?></p>
+  </div>
 </footer>
 
 <?php wp_footer(); ?>

@@ -3,8 +3,34 @@ Theme Name: My Theme
 Author: You
 Version: 1.0
 */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
 .site-header {
   background-color: #111;
+  color: white;
+}
+
+.site-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 20px;
 }
 
@@ -15,22 +41,194 @@ Version: 1.0
 
 .site-description {
   color: #ccc;
+  margin-top: 5px;
 }
 
-.container{
-    max-width: 1200px;
-    margin: 0 auto;
+/* Main content */
+main {
+  flex: 1;
+  padding: 20px;
 }
 
+/* Blog list cards */
+.post-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.post-item {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  width: calc(33.333% - 20px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post-item h2 a {
+  text-decoration: none;
+  color: #111;
+}
+
+.post-item img {
+  max-width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* Single post */
+.single-post {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.post-image img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.post-title {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.post-body p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.post-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.post-navigation a {
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+/* Footer */
 .site-footer {
   background-color: #111;
   color: white;
   text-align: center;
-  padding: 10px;
 }
 
-.post-item{
-    padding: 15px 0;
-    border-radius: 5px;
-    border: 1px solid #b1b1b1;
+.site-footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .post-item {
+    width: calc(50% - 20px);
   }
+}
+
+@media (max-width: 600px) {
+  .post-item {
+    width: 100%;
+  }
+}
+
+
+.main-menu {
+  margin-top: 10px;
+}
+
+.menu-items {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  float: right;
+  padding: 5px;
+}
+
+.menu-items li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+.menu-items li a:hover {
+  background-color: #333;
+  border-radius: 5px;
+}
+
+.login-register-container {
+  display: flex;
+  gap: 50px;
+  margin-top: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.login-form, .register-form {
+  background: #f0f0f0;
+  padding: 30px;
+  border-radius: 8px;
+  min-width: 250px;
+}
+
+.login-form input, .register-form input {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px;
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+.profile-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+
+.profile-container input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.profile-container button {
+  padding: 10px 20px;
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.profile-container button:hover {
+  background-color: #333;
+}
