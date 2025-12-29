@@ -1,0 +1,36 @@
+/*
+Theme Name: My Theme
+Author: You
+Version: 1.0
+*/
+.site-header {
+  background-color: #111;
+  padding: 20px;
+}
+
+.site-title a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-description {
+  color: #ccc;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.post-item{
+    padding: 15px 0;
+    border-radius: 5px;
+    border: 1px solid #b1b1b1;
+  }
